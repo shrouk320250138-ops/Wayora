@@ -1,0 +1,215 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Wayora helps you explore countries for tourism, study and work, and find trusted organizations that help you go abroad." />
+    <title>Wayora - Find Your Way Beyond Borders</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body class="page-home">
+
+    <!-- ===== Navbar (same in all pages) ===== -->
+    <div id="navbar">
+        <a href="index.html" class="brand" title="Wayora home">
+            <img src="images/logo.svg" alt="Wayora logo" class="brand-mark" />
+            <span class="brand-text">
+                <span class="logo">WAYORA</span>
+                <small>Find Your Way Beyond Borders</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" type="button" title="Open menu"><span></span><span></span><span></span></button>
+
+        <div class="nav-menu" id="nav-menu">
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="current"><img src="images/ui/home.svg" alt="" /><span>Home</span></a>
+                <a href="countries.html"><img src="images/ui/compass.svg" alt="" /><span>Explore Countries</span></a>
+                <a href="purpose.html"><img src="images/ui/target.svg" alt="" /><span>Our Purpose</span></a>
+                <a href="agencies.html"><img src="images/ui/building.svg" alt="" /><span>Agencies</span></a>
+                <a href="about.html"><img src="images/ui/info.svg" alt="" /><span>About Us</span></a>
+                <a href="contact.html"><img src="images/ui/mail.svg" alt="" /><span>Contact</span></a>
+            </div>
+            <div class="nav-actions">
+                <a href="search.html" class="nav-search" title="Search"><img src="images/ui/search.svg" alt="Search" /></a>
+                <a href="countries.html" class="btn btn-small btn-glow"><img src="images/ui/sparkle.svg" alt="" /><span>Explore</span></a>
+            </div>
+        </div>
+    </div>
+
+    <div id="main">
+
+        <!-- Hero: world landmarks background, centred title, glass search panel -->
+        <div class="hero">
+            <div class="hero-text">
+                <p class="badge-pill"><img src="images/ui/sparkle.svg" alt="" /><span id="hero-stats">Countries on 6 continents</span></p>
+                <h1>
+                    <span class="eyebrow">Explore the World with</span>
+                    <span class="brand-title">WAYORA</span>
+                </h1>
+                <p class="tagline">Find Your Way Beyond Borders.</p>
+                <p class="hero-sub">Explore countries for travel, study, or work. Discover international opportunities, official websites and trusted organizations that match your dreams and goals.</p>
+                <div class="hero-buttons">
+                    <a href="countries.html" class="btn btn-lg btn-arrow">Explore Countries</a>
+                    <a href="purpose.html" class="btn btn-lg btn-ghost btn-arrow"><img src="images/ui/pin.svg" alt="" /><span>Choose Your Purpose</span></a>
+                </div>
+            </div>
+
+            <!-- Quick search panel: sends the choices to countries.html -->
+            <div class="quick-search">
+                <form id="quick-search-form" action="countries.html" method="get">
+                    <div class="pill-group">
+                        <label class="pill"><input type="radio" name="purpose" value="all" checked="checked" /><span><img src="images/ui/all.svg" alt="" />All</span></label>
+                        <label class="pill"><input type="radio" name="purpose" value="tourism" /><span><img src="images/ui/tourism.svg" alt="" />Tourism</span></label>
+                        <label class="pill"><input type="radio" name="purpose" value="study" /><span><img src="images/ui/study.svg" alt="" />Study Abroad</span></label>
+                        <label class="pill"><input type="radio" name="purpose" value="work" /><span><img src="images/ui/work.svg" alt="" />Work Abroad</span></label>
+                        <label class="pill"><input type="radio" name="purpose" value="other" /><span><img src="images/ui/other.svg" alt="" />Other</span></label>
+                    </div>
+                    <div class="quick-fields">
+                        <div class="field">
+                            <label for="qs-country">Country</label>
+                            <div class="field-box"><img src="images/ui/pin-v.svg" alt="" /><input type="text" id="qs-country" name="q" maxlength="60" /></div>
+                        </div>
+                        <div class="field">
+                            <label for="qs-continent">Continent</label>
+                            <div class="field-box"><img src="images/ui/globe-v.svg" alt="" /><select id="qs-continent" name="continent">
+                            <option value="all">Anywhere</option>
+                            <option value="europe">Europe</option>
+                            <option value="asia">Asia</option>
+                            <option value="africa">Africa</option>
+                            <option value="north-america">North America</option>
+                            <option value="south-america">South America</option>
+                            <option value="oceania">Oceania</option>
+                            </select></div>
+                        </div>
+                        <div class="field">
+                            <label for="qs-sort">Sort by</label>
+                            <div class="field-box"><img src="images/ui/star-v.svg" alt="" /><select id="qs-sort" name="sort">
+                            <option value="name">Name (A to Z)</option>
+                            <option value="rating">Best rated</option>
+                            <option value="budget">Lowest budget</option>
+                            </select></div>
+                        </div>
+                        <button type="submit" class="btn btn-search"><span>Search</span><img src="images/ui/search.svg" alt="" /></button>
+                    </div>
+                </form>
+
+                <!-- Budget-friendly suggestions (AJAX / JSON) -->
+                <div class="suggest">
+                    <div class="suggest-head">
+                        <span class="suggest-title"><img src="images/ui/sparkle.svg" alt="" />Budget-friendly ideas for you</span>
+                        <a href="countries.html?sort=budget">See more ideas &#8594;</a>
+                    </div>
+                    <div class="suggest-row" id="suggest-grid"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust bar (numbers come from the database) -->
+        <div class="trust-bar">
+            <div class="trust-item"><img src="images/ui/globe-v.svg" alt="" /><div><strong><span id="stat-countries">30</span> Countries</strong><span>On all six inhabited continents</span></div></div>
+            <div class="trust-item"><img src="images/ui/study-v.svg" alt="" /><div><strong>Study and Work</strong><span>Universities, scholarships and jobs</span></div></div>
+            <div class="trust-item"><img src="images/ui/shield-v.svg" alt="" /><div><strong><span id="stat-agencies">15</span> Organizations</strong><span>Real programs with official websites</span></div></div>
+            <div class="trust-item"><img src="images/ui/heart-v.svg" alt="" /><div><strong>Free to Use</strong><span>Explore without an account</span></div></div>
+        </div>
+
+        <!-- Top destinations carousel (AJAX / JSON) -->
+        <div class="featured">
+            <h2>Explore Top Destinations</h2>
+            <p class="section-sub">Journeys that inspire, places that change you. Find your next story with us.</p>
+            <div class="carousel">
+                <button type="button" class="carousel-btn prev" id="carousel-prev" title="Previous destinations"><img src="images/ui/chevron-left.svg" alt="Previous" /></button>
+                <div class="carousel-track" id="featured-grid"></div>
+                <button type="button" class="carousel-btn next" id="carousel-next" title="Next destinations"><img src="images/ui/chevron-right.svg" alt="Next" /></button>
+            </div>
+            <p id="featured-error" class="notice hidden"></p>
+            <noscript><p>Please turn on JavaScript to see the destinations.</p></noscript>
+        </div>
+
+        <!-- Continents (counts from the database) -->
+        <div class="continents">
+            <h2>Explore by Continent</h2>
+            <p class="section-sub">From the Alps to the Andes, pick a part of the world.</p>
+            <div class="continent-grid" id="continent-grid"></div>
+        </div>
+
+        <!-- Purpose cards -->
+        <div class="purposes">
+            <h2>Choose Your Purpose</h2>
+            <p class="section-sub">What do you want to achieve beyond borders?</p>
+
+            <div class="card-container">
+
+                <div class="card purpose-card tourism">
+                    <span class="icon-circle"><img src="images/ui/tourism.svg" alt="" /></span>
+                    <h3>Tourism</h3>
+                    <p>Discover beautiful places around the world.</p>
+                    <p class="count-line"><span id="count-tourism">-</span> countries</p>
+                    <a href="countries.html?purpose=tourism" class="link-more">Explore</a>
+                </div>
+
+                <div class="card purpose-card study">
+                    <span class="icon-circle"><img src="images/ui/study.svg" alt="" /></span>
+                    <h3>Study Abroad</h3>
+                    <p>Find universities and scholarships.</p>
+                    <p class="count-line"><span id="count-study">-</span> countries</p>
+                    <a href="countries.html?purpose=study" class="link-more">Explore</a>
+                </div>
+
+                <div class="card purpose-card work">
+                    <span class="icon-circle"><img src="images/ui/work.svg" alt="" /></span>
+                    <h3>Work Abroad</h3>
+                    <p>Look for jobs and new opportunities.</p>
+                    <p class="count-line"><span id="count-work">-</span> countries</p>
+                    <a href="countries.html?purpose=work" class="link-more">Explore</a>
+                </div>
+
+                <div class="card purpose-card other">
+                    <span class="icon-circle"><img src="images/ui/other.svg" alt="" /></span>
+                    <h3>Other Opportunities</h3>
+                    <p>Volunteering, training, and exchange programs.</p>
+                    <p class="count-line"><span id="count-other">-</span> countries</p>
+                    <a href="countries.html?purpose=other" class="link-more">Explore</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ===== Footer (same in all pages) ===== -->
+    <div id="footer">
+        <div class="footer-top">
+            <a href="index.html" class="footer-brand">
+                <img src="images/logo.svg" alt="Wayora logo" />
+                <span><strong>WAYORA</strong><small>Find Your Way Beyond Borders.</small></span>
+            </a>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="countries.html">Explore Countries</a>
+                <a href="purpose.html">Our Purpose</a>
+                <a href="agencies.html">Agencies</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><img src="images/icons/facebook.svg" alt="Facebook" /></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><img src="images/icons/instagram.svg" alt="Instagram" /></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener" title="YouTube"><img src="images/icons/youtube.svg" alt="YouTube" /></a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><img src="images/icons/linkedin.svg" alt="LinkedIn" /></a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Wayora - E-JUST student project. Not affiliated with the organizations listed on this site.</p>
+    </div>
+
+    <!-- floating contact button (bottom right) -->
+    <a href="contact.html" class="fab" title="Contact the WAYORA team"><img src="images/ui/chat.svg" alt="Contact us" /></a>
+
+    <script type="text/javascript" src="js/utils.js"></script>
+    <script type="text/javascript" src="js/home.js"></script>
+    <script type="text/javascript" src="js/common.js"></script>
+
+</body>
+</html>

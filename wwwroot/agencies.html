@@ -1,0 +1,118 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Real organizations that help people study, work and take part in exchange programs abroad." />
+    <title>Organizations and Agencies - Wayora</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body class="page-inner">
+
+    <!-- ===== Navbar (same in all pages) ===== -->
+    <div id="navbar">
+        <a href="index.html" class="brand" title="Wayora home">
+            <img src="images/logo.svg" alt="Wayora logo" class="brand-mark" />
+            <span class="brand-text">
+                <span class="logo">WAYORA</span>
+                <small>Find Your Way Beyond Borders</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" type="button" title="Open menu"><span></span><span></span><span></span></button>
+
+        <div class="nav-menu" id="nav-menu">
+            <div class="nav-links" id="nav-links">
+                <a href="index.html"><img src="images/ui/home.svg" alt="" /><span>Home</span></a>
+                <a href="countries.html"><img src="images/ui/compass.svg" alt="" /><span>Explore Countries</span></a>
+                <a href="purpose.html"><img src="images/ui/target.svg" alt="" /><span>Our Purpose</span></a>
+                <a href="agencies.html" class="current"><img src="images/ui/building.svg" alt="" /><span>Agencies</span></a>
+                <a href="about.html"><img src="images/ui/info.svg" alt="" /><span>About Us</span></a>
+                <a href="contact.html"><img src="images/ui/mail.svg" alt="" /><span>Contact</span></a>
+            </div>
+            <div class="nav-actions">
+                <a href="search.html" class="nav-search" title="Search"><img src="images/ui/search.svg" alt="Search" /></a>
+                <a href="countries.html" class="btn btn-small btn-glow"><img src="images/ui/sparkle.svg" alt="" /><span>Explore</span></a>
+            </div>
+        </div>
+    </div>
+
+    <div id="main">
+        <div class="page-header header-agencies">
+            <p class="badge-pill"><img src="images/ui/building.svg" alt="" /><span>15 real organizations &middot; official websites</span></p>
+            <h1>Agencies and Organizations</h1>
+            <p>Real organizations that help you study, work and join exchange programs abroad.</p>
+
+            <form class="search-bar" id="agency-search-form" action="agencies.html" method="get">
+                <img src="images/ui/search-v.svg" alt="" />
+                <input type="text" id="agency-search" name="q" maxlength="60" title="Search for an organization" />
+                <button type="submit" id="agency-search-btn" title="Search"><span>Search</span><img src="images/ui/search.svg" alt="Search" /></button>
+            </form>
+        </div>
+
+        <div class="agencies">
+            <h2>Our Directory</h2>
+
+            <!-- Filters: type tabs + country -->
+            <div class="agency-tools">
+                <div class="chip-row" id="agency-chips">
+                    <button type="button" class="chip active" value=""><img src="images/ui/all.svg" alt="" />All</button>
+                    <button type="button" class="chip" value="Study"><img src="images/ui/study.svg" alt="" />Study</button>
+                    <button type="button" class="chip" value="Scholarships"><img src="images/ui/star.svg" alt="" />Scholarships</button>
+                    <button type="button" class="chip" value="Exchange"><img src="images/ui/users.svg" alt="" />Exchange</button>
+                    <button type="button" class="chip" value="Work"><img src="images/ui/work.svg" alt="" />Work</button>
+                </div>
+                <div class="inline-select">
+                    <label for="agency-country"><img src="images/ui/globe.svg" alt="" />Country</label>
+                    <select id="agency-country" name="country">
+                        <option value="">All countries</option>
+                    </select>
+                </div>
+            </div>
+
+            <p id="agency-count" class="results-count"></p>
+            <!-- Agency cards (built by js/agency.js from XML sent by ASP.NET) -->
+            <div class="card-container agency-grid" id="agency-grid"></div>
+            <p id="agency-none" class="notice hidden">No organizations found.</p>
+            <p class="note-box">WAYORA is a student project and is not affiliated with these organizations. The descriptions are short summaries; please check each official website for current details.</p>
+            <noscript><p>Please turn on JavaScript to see the organizations.</p></noscript>
+        </div>
+    </div>
+
+    <!-- ===== Footer (same in all pages) ===== -->
+    <div id="footer">
+        <div class="footer-top">
+            <a href="index.html" class="footer-brand">
+                <img src="images/logo.svg" alt="Wayora logo" />
+                <span><strong>WAYORA</strong><small>Find Your Way Beyond Borders.</small></span>
+            </a>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="countries.html">Explore Countries</a>
+                <a href="purpose.html">Our Purpose</a>
+                <a href="agencies.html">Agencies</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><img src="images/icons/facebook.svg" alt="Facebook" /></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><img src="images/icons/instagram.svg" alt="Instagram" /></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener" title="YouTube"><img src="images/icons/youtube.svg" alt="YouTube" /></a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><img src="images/icons/linkedin.svg" alt="LinkedIn" /></a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Wayora - E-JUST student project. Not affiliated with the organizations listed on this site.</p>
+    </div>
+
+    <!-- floating contact button (bottom right) -->
+    <a href="contact.html" class="fab" title="Contact the WAYORA team"><img src="images/ui/chat.svg" alt="Contact us" /></a>
+
+    <script type="text/javascript" src="js/utils.js"></script>
+    <script type="text/javascript" src="js/agency.js"></script>
+    <script type="text/javascript" src="js/common.js"></script>
+
+</body>
+</html>

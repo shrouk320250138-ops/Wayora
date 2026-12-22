@@ -1,0 +1,153 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Organization profile: services, countries and official website." />
+    <title>Agency Profile - Wayora</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body class="page-inner">
+
+    <!-- ===== Navbar (same in all pages) ===== -->
+    <div id="navbar">
+        <a href="index.html" class="brand" title="Wayora home">
+            <img src="images/logo.svg" alt="Wayora logo" class="brand-mark" />
+            <span class="brand-text">
+                <span class="logo">WAYORA</span>
+                <small>Find Your Way Beyond Borders</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" type="button" title="Open menu"><span></span><span></span><span></span></button>
+
+        <div class="nav-menu" id="nav-menu">
+            <div class="nav-links" id="nav-links">
+                <a href="index.html"><img src="images/ui/home.svg" alt="" /><span>Home</span></a>
+                <a href="countries.html"><img src="images/ui/compass.svg" alt="" /><span>Explore Countries</span></a>
+                <a href="purpose.html"><img src="images/ui/target.svg" alt="" /><span>Our Purpose</span></a>
+                <a href="agencies.html" class="current"><img src="images/ui/building.svg" alt="" /><span>Agencies</span></a>
+                <a href="about.html"><img src="images/ui/info.svg" alt="" /><span>About Us</span></a>
+                <a href="contact.html"><img src="images/ui/mail.svg" alt="" /><span>Contact</span></a>
+            </div>
+            <div class="nav-actions">
+                <a href="search.html" class="nav-search" title="Search"><img src="images/ui/search.svg" alt="Search" /></a>
+                <a href="countries.html" class="btn btn-small btn-glow"><img src="images/ui/sparkle.svg" alt="" /><span>Explore</span></a>
+            </div>
+        </div>
+    </div>
+
+    <div id="main">
+
+        <!-- Shown only when the agency cannot be loaded -->
+        <div id="agency-error" class="notice error-box hidden">
+            <h1>Organization not found</h1>
+            <p id="agency-error-text">We could not load this organization.</p>
+            <a href="agencies.html" class="btn btn-arrow">Back to Agencies</a>
+        </div>
+
+        <div id="agency-content">
+            <!-- Agency header (filled by JavaScript) -->
+            <div class="agency-hero">
+                <div class="agency-hero-text">
+                    <a href="agencies.html" class="back-pill"><img src="images/ui/chevron-left.svg" alt="" /><span>All organizations</span></a>
+                    <img id="agency-logo" class="agency-logo" src="images/agencies/daad.svg" alt="Organization badge" />
+                    <p class="kicker" id="agency-type"></p>
+                    <h1 id="agency-title">Agency</h1>
+                    <p id="agency-tagline" class="tagline"></p>
+                    <p class="city" id="agency-city"></p>
+                    <p id="agency-tags" class="tag-row"></p>
+                </div>
+                <img src="images/agencies/cover.svg" alt="Travel agency office" />
+            </div>
+
+            <!-- About -->
+            <div class="country-info">
+                <h2>About the Organization</h2>
+                <p id="agency-about" class="lead-text"></p>
+            </div>
+
+            <!-- Services + Countries -->
+            <div class="country-info">
+                <div class="two-col">
+
+                    <div class="card info-card">
+                        <h3><img src="images/ui/check.svg" alt="" />Services</h3>
+                        <ul id="list-services"><li>Loading...</li></ul>
+                    </div>
+
+                    <div class="card info-card">
+                        <h3><img src="images/ui/globe.svg" alt="" />Countries</h3>
+                        <ul id="list-countries" class="link-list"><li>Loading...</li></ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Official contact -->
+            <div class="country-info">
+                <h2>Official Contact</h2>
+                <div class="info-table-card">
+                    <table summary="Organization details">
+                        <tr>
+                            <th>Location</th>
+                            <td id="agency-address"></td>
+                        </tr>
+                        <tr>
+                            <th>Type</th>
+                            <td id="agency-type-cell"></td>
+                        </tr>
+                        <tr>
+                            <th>Website</th>
+                            <td id="agency-website"></td>
+                        </tr>
+                    </table>
+                    <p class="small-note">Phone numbers and emails are not listed here. Please use the contact page of the official website.</p>
+                </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="country-actions">
+                <a href="agencies.html" id="agency-contact-btn" class="btn btn-arrow" target="_blank" rel="noopener">Visit Official Website</a>
+                <a href="agencies.html" class="btn btn-ghost">Back to Agencies</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== Footer (same in all pages) ===== -->
+    <div id="footer">
+        <div class="footer-top">
+            <a href="index.html" class="footer-brand">
+                <img src="images/logo.svg" alt="Wayora logo" />
+                <span><strong>WAYORA</strong><small>Find Your Way Beyond Borders.</small></span>
+            </a>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="countries.html">Explore Countries</a>
+                <a href="purpose.html">Our Purpose</a>
+                <a href="agencies.html">Agencies</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><img src="images/icons/facebook.svg" alt="Facebook" /></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><img src="images/icons/instagram.svg" alt="Instagram" /></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener" title="YouTube"><img src="images/icons/youtube.svg" alt="YouTube" /></a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><img src="images/icons/linkedin.svg" alt="LinkedIn" /></a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Wayora - E-JUST student project. Not affiliated with the organizations listed on this site.</p>
+    </div>
+
+    <!-- floating contact button (bottom right) -->
+    <a href="contact.html" class="fab" title="Contact the WAYORA team"><img src="images/ui/chat.svg" alt="Contact us" /></a>
+
+    <script type="text/javascript" src="js/utils.js"></script>
+    <script type="text/javascript" src="js/agency.js"></script>
+    <script type="text/javascript" src="js/common.js"></script>
+
+</body>
+</html>

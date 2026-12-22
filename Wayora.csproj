@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Wayora</RootNamespace>
+    <AssemblyName>Wayora</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Entity Framework Core for SQL Server (downloaded automatically by Visual Studio) -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- the SQL script is for SQL Server Management Studio, it is not part of the website -->
+    <None Include="sql\**" CopyToOutputDirectory="Never" />
+  </ItemGroup>
+
+</Project>

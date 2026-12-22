@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  WAYORA - XML Schema for the answer of the ASP.NET API: GET api/agencies/xml
+  (built in Controllers/AgenciesController.cs, read in wwwroot/js/agency.js with DOMParser).
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+    <xs:element name="agencies">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="agency" minOccurs="0" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="name" type="xs:string"/>
+                            <xs:element name="type" type="xs:string"/>
+                            <xs:element name="location" type="xs:string"/>
+                            <xs:element name="tagline" type="xs:string"/>
+                            <xs:element name="logo" type="xs:string"/>
+                            <xs:element name="website" type="xs:anyURI"/>
+                            <xs:element name="tags">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="tag" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="countries">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="country" minOccurs="0" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:simpleContent>
+                                                    <xs:extension base="xs:string">
+                                                        <xs:attribute name="id" type="xs:string" use="required"/>
+                                                    </xs:extension>
+                                                </xs:simpleContent>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="id" type="xs:string" use="required"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+            <xs:attribute name="total" type="xs:nonNegativeInteger" use="required"/>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

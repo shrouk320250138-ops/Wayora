@@ -1,0 +1,133 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact the Wayora team. We would love to hear from you." />
+    <title>Contact Us - Wayora</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body class="page-inner">
+
+    <!-- ===== Navbar (same in all pages) ===== -->
+    <div id="navbar">
+        <a href="index.html" class="brand" title="Wayora home">
+            <img src="images/logo.svg" alt="Wayora logo" class="brand-mark" />
+            <span class="brand-text">
+                <span class="logo">WAYORA</span>
+                <small>Find Your Way Beyond Borders</small>
+            </span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" type="button" title="Open menu"><span></span><span></span><span></span></button>
+
+        <div class="nav-menu" id="nav-menu">
+            <div class="nav-links" id="nav-links">
+                <a href="index.html"><img src="images/ui/home.svg" alt="" /><span>Home</span></a>
+                <a href="countries.html"><img src="images/ui/compass.svg" alt="" /><span>Explore Countries</span></a>
+                <a href="purpose.html"><img src="images/ui/target.svg" alt="" /><span>Our Purpose</span></a>
+                <a href="agencies.html"><img src="images/ui/building.svg" alt="" /><span>Agencies</span></a>
+                <a href="about.html"><img src="images/ui/info.svg" alt="" /><span>About Us</span></a>
+                <a href="contact.html" class="current"><img src="images/ui/mail.svg" alt="" /><span>Contact</span></a>
+            </div>
+            <div class="nav-actions">
+                <a href="search.html" class="nav-search" title="Search"><img src="images/ui/search.svg" alt="Search" /></a>
+                <a href="countries.html" class="btn btn-small btn-glow"><img src="images/ui/sparkle.svg" alt="" /><span>Explore</span></a>
+            </div>
+        </div>
+    </div>
+
+    <div id="main">
+        <div class="page-header">
+            <p class="badge-pill"><img src="images/ui/chat.svg" alt="" /><span>We reply within a few days</span></p>
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you!</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+                <h2>Get in touch</h2>
+                <p>Questions about a country, a program or the website? Write to us.</p>
+
+                <a class="contact-line" href="mailto:info@wayora.com">
+                    <span class="icon-circle"><img src="images/ui/mail.svg" alt="" /></span><span>info@wayora.com</span>
+                </a>
+                <a class="contact-line" href="tel:+201001234567">
+                    <span class="icon-circle"><img src="images/ui/chat.svg" alt="" /></span><span>+20 100 123 4567</span>
+                </a>
+                <div class="contact-line">
+                    <span class="icon-circle"><img src="images/ui/pin.svg" alt="" /></span><span>Cairo, Egypt</span>
+                </div>
+            </div>
+
+            <!-- Contact form: checked by js/validation.js, then sent by AJAX to the ASP.NET API (api/contact) -->
+            <form class="search-box contact-form-card" id="contact-form" action="api/contact" method="post">
+
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" maxlength="60" />
+                <span class="field-error" id="err-name"></span>
+
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" maxlength="120" />
+                <span class="field-error" id="err-email"></span>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                <span class="field-error" id="err-message"></span>
+                <span class="char-count" id="message-count"></span>
+
+                <!-- spam trap: real visitors never see this field -->
+                <div class="trap"><label for="website">Leave this field empty</label><input type="text" id="website" name="website" tabindex="-1" /></div>
+
+                <button type="submit" class="btn btn-arrow" id="contact-submit">Send Message</button>
+                <p id="form-status" class="form-status hidden"></p>
+
+            </form>
+
+            <div class="globe-box">
+                <img src="images/globe.svg" alt="Globe with an airplane" />
+                <span class="script-text">Let's explore together...</span>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== Footer (same in all pages) ===== -->
+    <div id="footer">
+        <div class="footer-top">
+            <a href="index.html" class="footer-brand">
+                <img src="images/logo.svg" alt="Wayora logo" />
+                <span><strong>WAYORA</strong><small>Find Your Way Beyond Borders.</small></span>
+            </a>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="countries.html">Explore Countries</a>
+                <a href="purpose.html">Our Purpose</a>
+                <a href="agencies.html">Agencies</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" title="Facebook"><img src="images/icons/facebook.svg" alt="Facebook" /></a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener" title="Instagram"><img src="images/icons/instagram.svg" alt="Instagram" /></a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener" title="YouTube"><img src="images/icons/youtube.svg" alt="YouTube" /></a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><img src="images/icons/linkedin.svg" alt="LinkedIn" /></a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Wayora - E-JUST student project. Not affiliated with the organizations listed on this site.</p>
+    </div>
+
+    <!-- floating contact button (bottom right) -->
+    <a href="contact.html" class="fab" title="Contact the WAYORA team"><img src="images/ui/chat.svg" alt="Contact us" /></a>
+
+    <script type="text/javascript" src="js/utils.js"></script>
+    <script type="text/javascript" src="js/validation.js"></script>
+    <script type="text/javascript" src="js/contact.js"></script>
+    <script type="text/javascript" src="js/common.js"></script>
+
+</body>
+</html>
